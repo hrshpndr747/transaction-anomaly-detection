@@ -4,7 +4,7 @@ A portfolio-grade data science and ML engineering project that simulates payment
 transactions, creates stateful behavioural features, compares a rules baseline
 with an Isolation Forest model, and serves scored alerts through an API and dashboard.
 
-## Milestone 1 included here
+## Included here
 
 This starter repository deliberately begins without Kafka/Redpanda so that the
 data logic and evaluation can be tested first.
