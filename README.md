@@ -1,4 +1,4 @@
-# Streaming Transaction Anomaly Detection Platform
+# Behavior based Transaction Anomaly Detection
 
 A portfolio-grade data science and ML engineering project that simulates payment
 transactions, creates stateful behavioural features, compares a rules baseline
